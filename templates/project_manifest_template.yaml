@@ -1,0 +1,36 @@
+schema_version: "1.0"
+project_id: ""
+status: "onboarding"
+platform: "douyin"
+account:
+  account_id: ""
+  account_name: ""
+  relation: "current_account"
+business_goal:
+  primary: "customer_acquisition"
+  primary_outcomes:
+    - "effective_inquiries"
+    - "qualified_leads"
+    - "follow_up_opportunities"
+  upstream_metrics:
+    - "plays"
+    - "retention"
+    - "completion_rate"
+    - "engagement"
+daily_inputs:
+  - "own_account"
+  - "following_benchmarks"
+  - "supplemental_benchmarks"
+  - "relevant_trends"
+approval_policy:
+  topic: "user_required"
+  final_video: "user_required"
+  publish: "user_required"
+  rule_change: "user_required_then_system_applies"
+data_isolation:
+  independent_product_facts: true
+  independent_corpus: true
+  independent_account_baseline: true
+  independent_benchmark_pool: true
+  independent_calibration_history: true
+

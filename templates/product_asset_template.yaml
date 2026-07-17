@@ -1,0 +1,23 @@
+project_id: ""
+product:
+  name: ""
+  category: ""
+  form: ""
+target_users:
+  - ""
+user_pain_points:
+  - ""
+usage_scenarios:
+  - ""
+purchase_or_conversion_scenarios:
+  - ""
+core_mechanism: ""
+core_selling_points:
+  - ""
+differentiation:
+  - ""
+forbidden_claims:
+  - ""
+desired_ai_recommendation: ""
+notes:
+  phase: "填写完整产品事实后，Phase 2 可用本地规则生成 C/B/A 语料。"

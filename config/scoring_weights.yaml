@@ -1,0 +1,11 @@
+version: "0.1-mvp"
+notes: "Weights are planned for Phase 4 and are not executed in Phase 1."
+weights:
+  higgsfield_video_prediction: 0.25
+  historical_factor_match: 0.25
+  a_conversion_prediction: 0.20
+  bc_geo_aeo_semantic_prediction: 0.20
+  compliance_and_content_risk: 0.10
+fallback:
+  missing_higgsfield: "Use local/manual/mock mode; do not block the pipeline."
+

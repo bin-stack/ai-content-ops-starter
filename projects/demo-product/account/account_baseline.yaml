@@ -1,0 +1,22 @@
+schema_version: "1.0"
+project_id: "demo-product"
+platform: "douyin"
+account_id: ""
+account_name: ""
+captured_at: ""
+data_status: "not_collected"
+sample_policy:
+  historical_account_role: "cold_start_reference_only"
+  current_account_role: "calibration_source"
+  minimum_blind_prediction_samples_before_recalibration: 5
+business_metrics:
+  effective_inquiries: null
+  qualified_leads: null
+  follow_up_opportunities: null
+upstream_metrics:
+  median_plays: null
+  play_range: null
+  median_completion_rate: null
+  median_engagement_rate: null
+notes: []
+

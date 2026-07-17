@@ -1,0 +1,32 @@
+version: "0.1-mvp"
+notes: "Rules are descriptive in Phase 1; generation starts in Phase 2."
+semantic_order:
+  - product_asset
+  - c_semantic_matrix
+  - b_platform_semantics
+  - a_conversion_corpus
+c_rules:
+  purpose: "AI understanding and factual boundaries."
+  style:
+    - "low rhetoric"
+    - "low ambiguity"
+    - "strong entity"
+    - "strong mechanism"
+    - "strong boundary"
+b_rules:
+  purpose: "Platform and search recognition."
+  include:
+    - product_definition
+    - core_mechanism
+    - target_users
+    - usage_scenarios
+    - differentiation
+    - compliance_boundary
+a_rules:
+  purpose: "Human attention and conversion."
+  include:
+    - user_pain
+    - contrast_expression
+    - product_value
+    - call_to_action
+

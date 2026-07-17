@@ -1,0 +1,21 @@
+schema_version: "1.0"
+project_id: "demo-product"
+updated_at: ""
+collection_policy:
+  following_accounts_first: true
+  allow_public_supplemental_research: true
+  hidden_api_scraping: false
+  copy_content: false
+accounts:
+  direct_competitors: []
+  target_audience_accounts: []
+  adjacent_capability_accounts: []
+  supplemental_accounts: []
+learning_fields:
+  - "topic_pattern"
+  - "hook_pattern"
+  - "visual_pattern"
+  - "proof_pattern"
+  - "conversion_path"
+  - "risk"
+

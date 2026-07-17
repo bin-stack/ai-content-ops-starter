@@ -1,0 +1,45 @@
+# Secrets and local authentication
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+.coverage
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+
+# Browser profiles and local sessions
+tmp_*_profile/
+.auth/
+.cheat-cache/
+
+# Generated output and local handoff packages
+outputs/
+AI内容增长系统_Codex交接包/
+
+# Large project media should be stored outside normal Git history.
+projects/*/videos/**/*.mp4
+projects/*/videos/**/*.mov
+projects/*/videos/**/*.webm
+projects/*/visual_assets/**/*.png
+projects/*/visual_assets/**/*.jpg
+projects/*/visual_assets/**/*.jpeg
+projects/*/references/**/*.png
+projects/*/references/**/*.jpg
+projects/*/references/**/*.jpeg

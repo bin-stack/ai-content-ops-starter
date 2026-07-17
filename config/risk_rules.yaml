@@ -1,0 +1,20 @@
+version: "0.1-mvp"
+forbidden_actions:
+  - "auto_publish_douyin"
+  - "read_account_password"
+  - "read_cookie"
+  - "scrape_hidden_api"
+  - "auto_crawl_competitors"
+  - "forge_higgsfield_score"
+  - "forge_ai_retest_result"
+  - "forge_search_ranking"
+  - "forge_transaction_data"
+  - "hidden_text_or_keyword_stuffing"
+  - "false_reviews"
+  - "guarantee_viral"
+  - "guarantee_ai_recommendation"
+phase_1_enforcement:
+  external_api_required: false
+  database_required: false
+  web_dashboard_required: false
+

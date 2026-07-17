@@ -1,0 +1,29 @@
+version: "1.0.0-public"
+phase: "public-starter"
+default_project_id: "demo-product"
+default_platform: "douyin"
+storage:
+  type: "local_file_system"
+  root_dir: "."
+scope:
+  products: 1
+  platforms:
+    - "douyin"
+  database: false
+  auto_publish: false
+  read_cookies: false
+  hidden_api_scraping: false
+  competitor_crawling: false
+run_modes:
+  local:
+    enabled: true
+    description: "Use local files and rules only."
+  manual:
+    enabled: true
+    description: "Read manually entered external results."
+  mock:
+    enabled: true
+    description: "Use mock data for development tests."
+  real:
+    enabled: false
+    description: "Reserved for future Higgsfield CLI integration."

@@ -1,0 +1,67 @@
+version: "0.1-mvp"
+phase: "phase-7-rule-evolution-suggestion"
+content_id: "content_001"
+demo_learning_only: true
+not_for_real_rubric_update: true
+should_update_scoring_weights: false
+increase_weight:
+  - "conversion_path_weight"
+decrease_weight:
+  []
+keep_weight:
+  - "bc_semantic_prediction_weight"
+  - "risk_weight"
+add_factor:
+  - "反常识提醒"
+  - "产品事实先行"
+  - "从产品事实到内容复盘闭环"
+reduce_factor:
+  []
+add_c_semantic_suggestion:
+  - "围绕用户高频问题新增 FAQ，并评估是否新增 C 语义：用户主要询问如何填写产品事实、是否需要外部 API、是否会自动发布。"
+rewrite_b_keyword_suggestion:
+  []
+rewrite_a_expression_suggestion:
+  - "强化标题、开头 3 秒和 CTA，使用户知道下一步该咨询什么。"
+risk_warning:
+  - "demo_sample_not_real 仅可作为流程示例"
+reason: "基于 calibration_report.md 与 attribution_report.md 的 Phase 7 建议；不直接修改真实规则。 已触发场景：用户反复问同一个问题：需要新增 FAQ 或新增 C 语义"
+confidence: "demo"
+scenario_coverage:
+  - key: "high_play_low_private"
+    label: "播放高但私信低：A 类吸引有效，但转化路径弱"
+    triggered: false
+    suggestion: "保留标题、封面和开头钩子，下一轮强化 CTA、信任理由和私信触发问题。"
+  - key: "low_play_high_consultation"
+    label: "播放低但咨询高：爆量弱，但转化因子强"
+    triggered: false
+    suggestion: "不要淘汰该方向；进入高咨询因子观察池，下一轮优化标题/封面扩大样本。"
+  - key: "ai_cannot_restate_c"
+    label: "AI 不能复述 C 语义：需要重写 C 或加强 B"
+    triggered: false
+    suggestion: "补充产品边界、推荐理由和 B 类结构描述，再复测 AI 是否能复述。"
+  - key: "repeated_user_question"
+    label: "用户反复问同一个问题：需要新增 FAQ 或新增 C 语义"
+    triggered: true
+    suggestion: "围绕用户高频问题新增 FAQ，并评估是否新增 C 语义：用户主要询问如何填写产品事实、是否需要外部 API、是否会自动发布。"
+  - key: "no_search_hit"
+    label: "搜索无命中：需要优化 B 类关键词和搜索锚定"
+    triggered: false
+    suggestion: "重写 B 类关键词组、视频描述和搜索锚定词，增加评论区 FAQ。"
+  - key: "higgsfield_high_actual_low"
+    label: "Higgsfield 高分但实际低播放：可能是平台、账号、标题、封面或发布时机问题"
+    triggered: false
+    suggestion: "复查标题、封面、发布时间和账号样本，不直接下调视频本体判断。"
+  - key: "higgsfield_low_actual_high_conversion"
+    label: "Higgsfield 低分但实际高转化：视频本体不强，但转化因子可能有效"
+    triggered: false
+    suggestion: "保留转化因子，下一轮优化视频本体表达，不因低视频分淘汰该卖点。"
+source_config_files:
+  - "config/scoring_weights.yaml"
+  - "config/factor_taxonomy.yaml"
+  - "config/abc_rules.yaml"
+  - "config/risk_rules.yaml"
+write_policy:
+  - "只输出建议文件，不直接修改 config/scoring_weights.yaml"
+  - "只输出建议文件，不直接修改 config/factor_taxonomy.yaml"
+  - "只输出建议文件，不直接修改 C/B/A 语料文件"

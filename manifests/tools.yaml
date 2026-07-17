@@ -1,0 +1,42 @@
+schema_version: "1.0"
+release: "v1.0.0-public"
+
+tools:
+  - id: "python-core"
+    role: "本地语义、预测、复盘和报告执行"
+    required_for_core: true
+    recommended_version: "3.12"
+    install_source: "https://www.python.org/"
+    authentication: "none"
+
+  - id: "codex-browser-or-chrome-control"
+    role: "用户授权后的账号、公开对标和热点数据更新"
+    required_for_core: false
+    required_for_browser_workflows: true
+    authentication: "用户在新环境重新登录"
+    state_policy: "不迁移Cookie、浏览器目录或会话Token"
+
+  - id: "lovart-seedance"
+    role: "可选的视频生成路径"
+    required_for_core: false
+    bundled: false
+    authentication: "用户使用自己的Lovart账号和凭据"
+    note: "本仓库不提供模型访问权，也不在安装阶段触发付费生成"
+
+  - id: "higgsfield"
+    role: "可选的发布前视频本体预测"
+    required_for_core: false
+    bundled: false
+    supported_core_modes:
+      - "local"
+      - "mock"
+      - "manual"
+    real_status: "not_bundled"
+
+  - id: "cheat-on-content"
+    role: "校准实验方法参考"
+    required_for_core: false
+    bundled: false
+    source: "https://github.com/XBuilderLAB/cheat-on-content.git"
+    reference_commit: "9c42fe0c932fe81a12f07428492bdf7ae8488f41"
+    license: "MIT"

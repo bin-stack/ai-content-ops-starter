@@ -1,0 +1,15 @@
+version: "0.1-mvp"
+project_id: ""
+product_name: ""
+semantic_class: "C"
+description: "AI 语义矩阵模板。Phase 2 输出应由产品事实生成，不应直接手写营销文案。"
+entries:
+  - id: "C001"
+    type: "entity_attribute_mechanism_result"
+    entity: ""
+    attribute: ""
+    mechanism: ""
+    result: ""
+    boundary: ""
+    source: "product_asset"
+
