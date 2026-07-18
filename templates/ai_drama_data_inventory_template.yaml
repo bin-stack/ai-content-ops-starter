@@ -1,0 +1,78 @@
+schema_version: "1.0"
+project_id: ""
+data_status: "pending_verification"
+
+series:
+  series_id: ""
+  title: "pending_verification"
+  platform: "douyin"
+  total_episodes: "pending_verification"
+  free_episode_range: "pending_verification"
+  paid_entry_episode: "pending_verification"
+  monetization_mode: "pending_verification"
+  membership_price: "pending_verification"
+
+identifiers:
+  douyin_account_id_available: false
+  miniapp_id_available: false
+  album_id_available: false
+  video_ids_available: false
+  order_ids_available: false
+
+exports:
+  short_video_metrics:
+    status: "not_provided"
+    path: ""
+    date_range: ""
+  miniapp_behavior:
+    status: "not_provided"
+    path: ""
+    date_range: ""
+  transactions:
+    status: "not_provided"
+    path: ""
+    date_range: ""
+  refunds:
+    status: "not_provided"
+    path: ""
+    date_range: ""
+  member_rights_events:
+    status: "not_provided"
+    path: ""
+    date_range: ""
+
+episode_mapping:
+  episode_list_available: false
+  creative_to_episode_mapping_available: false
+  video_to_creative_mapping_available: false
+  mapping_file: ""
+
+creative_metadata:
+  title_available: false
+  cover_available: false
+  opening_structure_available: false
+  duration_available: false
+  cliffhanger_available: false
+  paywall_version_available: false
+
+miniapp_events:
+  event_catalog_available: false
+  configured_events: []
+  desired_events:
+    - "episode_start"
+    - "episode_complete"
+    - "next_episode_click"
+    - "paywall_view"
+    - "purchase_click"
+    - "payment_success"
+    - "membership_activated"
+    - "member_revisit"
+
+privacy:
+  contains_personal_data: "pending_verification"
+  contains_raw_user_identifiers: "pending_verification"
+  contains_secrets_or_tokens: false
+  storage_location: "private_external_root"
+  git_commit_allowed: false
+
+notes: []
